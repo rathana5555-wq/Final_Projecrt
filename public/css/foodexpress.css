@@ -1,0 +1,196 @@
+:root {
+    --fe-orange: #ff6b00;
+    --fe-orange-dark: #e05600;
+    --fe-orange-soft: #fff3eb;
+    --fe-bg: #fffaf6;
+    --fe-ink: #1f2937;
+    --fe-muted: #6b7280;
+    --fe-border: #f1e5dc;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', 'Kantumruy Pro', 'Noto Sans Khmer', system-ui, -apple-system, sans-serif;
+    background-color: var(--fe-bg);
+    color: var(--fe-ink);
+    line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    line-height: 1.4;
+}
+
+.text-orange {
+    color: var(--fe-orange) !important;
+}
+
+.bg-orange {
+    background-color: var(--fe-orange) !important;
+}
+
+.bg-orange-soft {
+    background-color: var(--fe-orange-soft) !important;
+}
+
+.btn-orange {
+    background-color: var(--fe-orange);
+    border-color: var(--fe-orange);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 0.75rem;
+    transition: all 0.2s ease;
+}
+
+.btn-orange:hover,
+.btn-orange:focus {
+    background-color: var(--fe-orange-dark);
+    border-color: var(--fe-orange-dark);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(255, 107, 0, 0.25);
+}
+
+.btn-outline-orange {
+    color: var(--fe-orange);
+    border-color: var(--fe-orange);
+    font-weight: 600;
+    border-radius: 0.75rem;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-orange:hover,
+.btn-outline-orange:focus {
+    background-color: var(--fe-orange);
+    border-color: var(--fe-orange);
+    color: #ffffff;
+}
+
+.fe-navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--fe-border);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+}
+
+.fe-card {
+    background-color: #ffffff;
+    border: 1px solid var(--fe-border);
+    border-radius: 1rem;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.fe-card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(255, 107, 0, 0.1);
+}
+
+.fe-hero {
+    background: linear-gradient(135deg, #ff6b00 0%, #ff8c38 60%, #ffa861 100%);
+    border-radius: 1.5rem;
+    color: #ffffff;
+}
+
+.fe-category-pill {
+    background-color: #ffffff;
+    border: 1px solid var(--fe-border);
+    border-radius: 1rem;
+    padding: 1rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--fe-ink);
+    display: block;
+    transition: all 0.2s ease;
+}
+
+.fe-category-pill:hover {
+    border-color: var(--fe-orange);
+    background-color: var(--fe-orange-soft);
+    color: var(--fe-orange-dark);
+    transform: translateY(-3px);
+}
+
+.fe-category-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 999px;
+    background-color: var(--fe-orange-soft);
+    color: var(--fe-orange);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.fe-food-img {
+    height: 185px;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    background: linear-gradient(135deg, #fff3eb, #ffe3cf);
+}
+
+.fe-food-placeholder {
+    height: 185px;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    background: linear-gradient(135deg, #fff3eb, #ffe3cf);
+    color: var(--fe-orange);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+
+/* Dashboard Sidebar Layout */
+.fe-dashboard-wrapper {
+    min-height: 100vh;
+    display: flex;
+}
+
+.fe-sidebar {
+    width: 260px;
+    background-color: #ffffff;
+    border-right: 1px solid var(--fe-border);
+    flex-shrink: 0;
+}
+
+.fe-sidebar .nav-link {
+    color: var(--fe-ink);
+    font-weight: 500;
+    border-radius: 0.75rem;
+    padding: 0.65rem 1rem;
+    margin-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: all 0.15s ease;
+}
+
+.fe-sidebar .nav-link:hover {
+    background-color: var(--fe-orange-soft);
+    color: var(--fe-orange-dark);
+}
+
+.fe-sidebar .nav-link.active {
+    background-color: var(--fe-orange);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(255, 107, 0, 0.25);
+}
+
+.fe-dashboard-main {
+    flex-grow: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.fe-footer {
+    background-color: #ffffff;
+    border-top: 1px solid var(--fe-border);
+}
+
+@media (max-width: 991.98px) {
+    .fe-sidebar {
+        display: none;
+    }
+}
